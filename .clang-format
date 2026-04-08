@@ -1,0 +1,14 @@
+BasedOnStyle: LLVM
+
+IndentWidth: 4
+UseTab: Never
+ReflowComments: false
+ColumnLimit: 0
+
+BreakBeforeBraces: Custom
+BraceWrapping:
+    BeforeElse: true
+
+AllowShortCaseLabelsOnASingleLine: true
+AllowShortIfStatementsOnASingleLine: AllIfsAndElse
+AllowShortLoopsOnASingleLine: true
